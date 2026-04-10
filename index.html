@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ghibli World — HTML Multimedia</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+
+    <!-- Floating dust / soot sprites -->
+    <div class="spirits-layer" aria-hidden="true">
+      <span class="spirit"></span>
+      <span class="spirit"></span>
+      <span class="spirit"></span>
+      <span class="spirit"></span>
+      <span class="spirit"></span>
+      <span class="spirit"></span>
+      <span class="spirit"></span>
+      <span class="spirit"></span>
+    </div>
+
+    <!-- Drifting leaves -->
+    <div class="leaves-layer" aria-hidden="true">
+      <span class="leaf">🍃</span>
+      <span class="leaf">🍂</span>
+      <span class="leaf">🌿</span>
+      <span class="leaf">🍃</span>
+      <span class="leaf">🍂</span>
+      <span class="leaf">🌿</span>
+    </div>
+
+    <!-- ═══════════════ HEADER ═══════════════ -->
+    <header class="site-header">
+      <div class="header-sky"></div>
+      <div class="header-inner">
+        <p class="pre-title">✦ Studio Ghibli ✦</p>
+        <h1 class="main-title">Dunia Ajaib<br /><em>Ghibli</em></h1>
+        <p class="header-sub">
+          Sebuah perjalanan ke negeri dongeng yang hangat, damai, dan penuh keajaiban
+        </p>
+        <div class="header-deco">
+          <span class="deco-line"></span>
+          <span class="deco-icon">❦</span>
+          <span class="deco-line"></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+
+      <!-- ═══════════════ VIDEO SECTION ═══════════════ -->
+      <section class="media-section" id="sec-video">
+        <div class="section-tag">
+          <span>◈ Video</span>
+        </div>
+        <h2 class="section-title">Musik Jiwa Ghibli</h2>
+        <p class="section-desc">
+          Karya agung Joe Hisaishi — komposer di balik semua musik ikonik Studio Ghibli.
+          Biarkan melodi ini membawa kamu ke alam dongeng.
+        </p>
+        <div class="video-frame-wrap" id="video">
+          <div class="video-corner tl"></div>
+          <div class="video-corner tr"></div>
+          <div class="video-corner bl"></div>
+          <div class="video-corner br"></div>
+          <iframe
+            src="https://www.youtube.com/watch?v=HaLISMAGdOE&list=PLrMoWLZPWpBU8qR-2hp90obIEEAelORR1&index=3"
+            title="MY NEIGHBOR TOTORO | Official English Trailer"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="media-hint">🎬 Klik bingkai video untuk info tambahan!</p>
+      </section>
+
+      <div class="section-divider" aria-hidden="true">
+        <span>· · · 🌾 · · ·</span>
+      </div>
+
+      <!-- ═══════════════ AUDIO SECTION ═══════════════ -->
+      <section class="media-section" id="sec-audio">
+        <div class="section-tag">
+          <span>◈ Audio</span>
+        </div>
+        <h2 class="section-title">Suara Alam Tersembunyi</h2>
+        <p class="section-desc">
+          Dengarkan suara-suara magis yang menemani setiap petualangan di dunia Ghibli —
+          angin sepoi, gemerisik daun, dan kehangatan sore hari.
+        </p>
+        <div class="audio-card" id="audio">
+          <div class="audio-illustration">
+            <div class="totoro-silhouette" aria-hidden="true">
+              <!-- SVG Totoro sederhana -->
+              <svg viewBox="0 0 120 130" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="60" cy="85" rx="38" ry="42" fill="#6b7e6d" opacity="0.8"/>
+                <circle cx="60" cy="48" r="26" fill="#6b7e6d" opacity="0.8"/>
+                <ellipse cx="48" cy="44" rx="6" ry="8" fill="#f5f0e4"/>
+                <ellipse cx="72" cy="44" rx="6" ry="8" fill="#f5f0e4"/>
+                <circle cx="48" cy="46" r="3.5" fill="#2d3a2d"/>
+                <circle cx="72" cy="46" r="3.5" fill="#2d3a2d"/>
+                <circle cx="49.5" cy="44.5" r="1.2" fill="white"/>
+                <circle cx="73.5" cy="44.5" r="1.2" fill="white"/>
+                <ellipse cx="60" cy="60" rx="5" ry="3" fill="#4a5e4a"/>
+                <!-- Telinga -->
+                <ellipse cx="42" cy="26" rx="7" ry="12" fill="#6b7e6d" opacity="0.8" transform="rotate(-10 42 26)"/>
+                <ellipse cx="78" cy="26" rx="7" ry="12" fill="#6b7e6d" opacity="0.8" transform="rotate(10 78 26)"/>
+                <!-- Dasi / belly -->
+                <ellipse cx="60" cy="90" rx="22" ry="28" fill="#8fa690" opacity="0.5"/>
+                <!-- Garis perut -->
+                <line x1="52" y1="75" x2="68" y2="75" stroke="#4a5e4a" stroke-width="1" opacity="0.6"/>
+                <line x1="50" y1="82" x2="70" y2="82" stroke="#4a5e4a" stroke-width="1" opacity="0.6"/>
+                <line x1="52" y1="89" x2="68" y2="89" stroke="#4a5e4a" stroke-width="1" opacity="0.6"/>
+              </svg>
+            </div>
+            <div class="audio-waves">
+              <span class="aw"></span>
+              <span class="aw"></span>
+              <span class="aw"></span>
+              <span class="aw"></span>
+              <span class="aw"></span>
+            </div>
+          </div>
+          <div class="audio-player-wrap">
+            <p class="audio-label">♪ Ghibli Ambient Sound</p>
+            <audio controls>
+              <!-- Ganti src dengan file audio lokal kamu -->
+              <!-- Contoh: <source src="ghibli_ost.mp3" type="audio/mpeg"> -->
+              <source src="https://alone-coral-ps9g5vih1n.edgeone.app/chase9602-the-wind-awakening-memories-of-the-forest-468155.mp3" type="audio/mpeg" />
+              <source src="https://alone-coral-ps9g5vih1n.edgeone.app/chase9602-the-wind-awakening-memories-of-the-forest-468155.mp3" type="audio/ogg" />
+              Browser Anda tidak mendukung elemen audio.
+            </audio>
+            <p class="audio-note">
+              💡 <em>Ghibli Ambient Sound</em>
+            </p>
+          </div>
+        </div>
+        <p class="media-hint">🎵 Klik area kartu audio untuk info!</p>
+      </section>
+
+      <div class="section-divider" aria-hidden="true">
+        <span>· · · 🌸 · · ·</span>
+      </div>
+
+      <!-- ═══════════════ GAMBAR SECTION ═══════════════ -->
+      <section class="media-section" id="sec-gambar">
+        <div class="section-tag">
+          <span>◈ Galeri</span>
+        </div>
+        <h2 class="section-title">Lanskap Negeri Dongeng</h2>
+        <p class="section-desc">
+          Pemandangan indah yang mengingatkan kita pada dunia-dunia magis dalam film Ghibli —
+          hutan sunyi, langit keemasan, dan alam yang hidup bernafas.
+        </p>
+
+        <div class="gallery-grid">
+          <!-- Gambar 1 -->
+          <div class="gallery-card" id="gambar1">
+            <div class="img-wrap">
+              <picture>
+                <source
+                  media="(max-width: 600px)"
+                  srcset="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=480&q=80"
+                />
+                <source
+                  media="(min-width: 601px)"
+                  srcset="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=900&q=85"
+                />
+                <img
+                  src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=900&q=85"
+                  alt="Sinar matahari menembus hutan yang rimbun dan magis"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="img-overlay">
+                <p>🌳 Hutan Sunyi</p>
+                <span>Seperti hutan dalam Totoro</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="caption-num">01</span>
+              <span class="caption-text">Sinar Hutan Ajaib</span>
+            </div>
+          </div>
+
+          <!-- Gambar 2 -->
+          <div class="gallery-card" id="gambar2">
+            <div class="img-wrap">
+              <picture>
+                <source
+                  media="(max-width: 600px)"
+                  srcset="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=480&q=80"
+                />
+                <source
+                  media="(min-width: 601px)"
+                  srcset="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=85"
+                />
+                <img
+                  src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=85"
+                  alt="Pegunungan dengan awan dramatis yang mengingatkan Castle in the Sky"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="img-overlay">
+                <p>☁️ Negeri di Atas Awan</p>
+                <span>Seperti Laputa, Castle in the Sky</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <span class="caption-num">02</span>
+              <span class="caption-text">Langit Laputa</span>
+            </div>
+          </div>
+        </div>
+        <p class="media-hint">🖼️ Hover atau klik gambar untuk info!</p>
+      </section>
+
+    </main>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="site-footer">
+      <div class="footer-deco">
+        <span class="deco-line"></span>
+        <span class="deco-icon">❦</span>
+        <span class="deco-line"></span>
+      </div>
+      <p class="footer-quote">
+        <em>"You cannot alter your fate. However, you can rise to meet it."</em><br />
+        <span>— Princess Mononoke</span>
+      </p>
+      <p class="footer-credit">
+        ✦ Tugas Praktikum Web Design Development — UMY ✦
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
